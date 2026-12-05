@@ -1,5 +1,14 @@
 # Cloud-Native Microservice Anti-Pattern Detection Framework
 
+> **Status: frozen prototype (tag `dissertation-v1`).**
+> This repository is the proof of concept from my MSc dissertation (Staffordshire University, 2025) and is no longer developed.
+> The detector in `simple_real_detector.py` performs real pattern matching, but the per-dataset results shown in the dashboard,
+> this README and the dissertation (for gs-spring-boot, spring-petclinic-microservices, sock-shop and eShopOnContainers)
+> come from fixed lists in `dataset_specific_analyzer.py`, not from analysing those systems. The validation figures
+> (100% precision, 66.7% recall) come from two sample files and should not be read as results.
+>
+> Follow-up research with a new detector, pinned systems and a labelled ground truth is in a separate repository.
+
 ## Overview
 Proof-of-concept implementation for MSc dissertation demonstrating multi-tool integration for detecting anti-patterns in microservice architectures.
 
