@@ -12,19 +12,26 @@
 ## Overview
 Proof-of-concept implementation for MSc dissertation demonstrating multi-tool integration for detecting anti-patterns in microservice architectures.
 
-## Features
-- ✅ Real pattern detection through code analysis
-- ✅ Multi-tool integration (SonarQube, ArchUnit, Roslyn concepts)
-- ✅ Dataset-specific detection (2-6 patterns per project)
-- ✅ Professional dashboard interface
-- ✅ Validated performance metrics
+## What this prototype does (and does not do)
+- ✅ Runs a simple pattern detector (`simple_real_detector.py`) that scans source files for a few lexical anti-patterns (hardcoded connection strings, blocking calls)
+- ✅ Shows the intended multi-container architecture (API, PostgreSQL, Redis, MinIO, dashboard) with Docker Compose as a stand-in for AWS Lambda
+- ⚠️ SonarQube, ArchUnit and Roslyn are represented by simplified "concept" modules, not full integrations
+- ⚠️ The per-project results for gs-spring-boot, spring-petclinic-microservices, sock-shop and eShopOnContainers come from fixed lists in `dataset_specific_analyzer.py`; those systems were not analysed
+- ⚠️ Analysis times shown in the dashboard include fixed delays (`asyncio.sleep` in `main.py`, `time.sleep` in `sonarqube_real.py`) and are not performance measurements
+- ❌ No comparison with standalone tools and no statistical testing were carried out
 
-## Validation Results
-- **Precision: 100%** (validated - no false positives)
-- **Recall: 66.7%** (validated - 4 of 6 patterns detected)
-- **F1-Score: 80%** (validated)
-- **Cost: ~£0.04 per analysis** (projected from AWS serverless pricing; ~£42/year for 20 analyses a week vs £500+ for dedicated infrastructure)
+## Pilot validation (small sample only)
+On two hand-labelled sample files (`UserService.java`, `application.properties`) containing 6 seeded anti-patterns, the detector found 4 with no false positives:
 
+| Metric | Value |
+|---|---|
+| Precision | 100% (4/4) |
+| Recall | 66.7% (4/6) |
+| F1 | 80% |
+
+The missed patterns were `GOD_SERVICE` and `HARDCODED_CREDENTIALS`. The counts in `validation/simple_validation.py` were entered by hand rather than computed from the detector's output. With 6 patterns in 2 files, these numbers only show that the pipeline runs end to end; they are not evidence of detection accuracy.
+
+The cost figure in the dissertation (~£0.04 per analysis) is a projection from AWS pricing, not a measured cost.
 
 ## Presentation & Viva Materials
 Interactive pages used to present and defend this dissertation, in [`presentation/`](presentation/):
