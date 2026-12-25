@@ -1046,7 +1046,7 @@
                             </div>
                         </div>
                         <div class="impl-section">
-                            <h3 class="section-title"><i class="fas fa-search"></i> Patterns Detected (examples)</h3>
+                            <h3 class="section-title"><i class="fas fa-search"></i> Target Patterns (examples)</h3>
                             <div class="patterns-grid">
                                 <span class="pattern-pill">Hardcoded Connection</span>
                                 <span class="pattern-pill">Hardcoded Endpoints</span>
@@ -1058,7 +1058,7 @@
                                 <span class="pattern-pill">Service Intimacy</span>
                                 <span class="pattern-pill">Missing Idempotency</span>
                             </div>
-                            <p style="margin-top:16px;font-size:13px;color:#94a3b8;">Real analysis of source code (e.g. connection strings, <code>Thread.sleep</code>, shared databases, imports), not pre-set results.</p>
+                            <p style="margin-top:16px;font-size:13px;color:#94a3b8;">The working detector scans Java and config files (e.g. connection strings, <code>Thread.sleep</code>, imports). Per-project dashboard results are fixed examples.</p>
                             <a href="demo-architecture.html#app" style="display:inline-block;margin-top:14px;color:#06b6d4;font-weight:600;text-decoration:none;border-bottom:2px solid #06b6d4;">See the dashboard &amp; API running →</a>
                         </div>
                     </div>
@@ -1112,7 +1112,7 @@
                         </div>
                     </div>
                     <div class="projects-chart">
-                        <p style="text-align:center;color:#cbd5e1;margin-bottom:30px;">Anti-patterns detected per project (analysis time)</p>
+                        <p style="text-align:center;color:#cbd5e1;margin-bottom:30px;">Example dashboard output per project (illustrative, not measured)</p>
                         <div class="chart-bars">
                             <div class="bar-group">
                                 <div class="bar">
@@ -1151,11 +1151,11 @@
             <div class="achievement-box">
                 <h3 class="achievement-title"><i class="fas fa-check-circle"></i> Validation Results</h3>
                 <ul class="achievement-list">
-                    <li>Tested on 4 real projects (15-67 files)</li>
-                    <li>100% precision achieved (0 false positives)</li>
-                    <li>66.7% recall (4/6 patterns detected)</li>
-                    <li>Time grew roughly linearly with size (~5 s → ~35 s)</li>
-                    <li>2–6 patterns detected per project</li>
+                    <li>Small pilot: 2 sample files, 6 known patterns</li>
+                    <li>100% precision in the pilot (0 false positives)</li>
+                    <li>66.7% recall in the pilot (4/6 patterns)</li>
+                    <li>Dashboard times include set delays, not measurements</li>
+                    <li>Per-project results are illustrative examples</li>
                 </ul>
             </div>
             <div class="achievement-box">

@@ -36,11 +36,11 @@ The cost figure in the dissertation (~£0.04 per analysis) is a projection from 
 ## Presentation & Viva Materials
 Interactive pages used to present and defend this dissertation, in [`presentation/`](presentation/):
 
-- **[Start page](https://mahyadmi.github.io/microservice-antipattern-detector/presentation/)**: links to everything below
-- **[Viva slides](https://mahyadmi.github.io/microservice-antipattern-detector/presentation/viva-presentation.html)**: 7-slide deck
-- **[One-page summary](https://mahyadmi.github.io/microservice-antipattern-detector/presentation/viva-summary.html)**: problem → solution → results
-- **[Architecture demo](https://mahyadmi.github.io/microservice-antipattern-detector/presentation/demo-architecture.html)**: containers, detection flow, results
-- **[Semantic similarity explained](https://mahyadmi.github.io/microservice-antipattern-detector/presentation/semantic-similarity.html)**: how duplicate findings are matched
+- **[Start page](https://mahyad.uk/microservice-antipattern-detector/presentation/)**: links to everything below
+- **[Viva slides](https://mahyad.uk/microservice-antipattern-detector/presentation/viva-presentation.html)**: 7-slide deck
+- **[One-page summary](https://mahyad.uk/microservice-antipattern-detector/presentation/viva-summary.html)**: problem → solution → results
+- **[Architecture demo](https://mahyad.uk/microservice-antipattern-detector/presentation/demo-architecture.html)**: containers, detection flow, results
+- **[Semantic similarity explained](https://mahyad.uk/microservice-antipattern-detector/presentation/semantic-similarity.html)**: how duplicate findings are matched
 
 ## Setup
 1. Clone repository
@@ -108,7 +108,7 @@ GET /api/health - Health check
 POST /api/analysis - Start analysis
 GET /api/analysis/{id}/results - Get results
 
-Tested Datasets
+Example Datasets (fixed demo results, not analysed)
 DatasetFilesLOCPatterns Detectedgs-spring-boot152,3412spring-petclinic-microservices425,1234sock-shop384,5675eShopOnContainers678,2346
 Technologies Used
 

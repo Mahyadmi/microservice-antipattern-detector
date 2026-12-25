@@ -466,7 +466,7 @@
                         <div class="step-number">3</div>
                         <div class="step-content">
                             <strong>Pattern Detection</strong><br>
-                            Real code analysis in <code>simple_real_detector.py</code> and <code>dataset_specific_analyzer.py</code>
+                            Pattern matching in <code>simple_real_detector.py</code>; <code>dataset_specific_analyzer.py</code> supplies fixed example results
                         </div>
                     </div>
                     <div class="flow-step">
@@ -516,7 +516,7 @@
                         <h4>Performance</h4>
                         <div class="metric">
                             <span class="metric-label">Execution time:</span>
-                            <span class="metric-value">~5–35 s per project</span>
+                            <span class="metric-value">not measured (demo uses set delays)</span>
                         </div>
                         <div class="metric">
                             <span class="metric-label">Cost per analysis (projected):</span>
@@ -528,7 +528,7 @@
                         </div>
                     </div>
                     <div class="result-card">
-                        <h4>Example Patterns Detected</h4>
+                        <h4>Target Patterns (examples)</h4>
                         <ul style="list-style: none; padding: 0;">
                             <li>✅ Hardcoded connections, endpoints &amp; credentials</li>
                             <li>✅ Synchronous blocking</li>
@@ -540,7 +540,7 @@
                         </ul>
                     </div>
                     <div class="result-card">
-                        <h4>Test Projects</h4>
+                        <h4>Example Projects (fixed demo results, not analysed)</h4>
                         <ul style="list-style: none; padding: 0;">
                             <li>📁 gs-spring-boot (15 files) → 2 patterns, ~5 s</li>
                             <li>📁 spring-petclinic-microservices (42 files) → 4 patterns, ~15 s</li>
@@ -597,7 +597,7 @@
                         <strong>Implementation Files:</strong><br>
                         • <code>simple_real_detector.py</code> - Core detection algorithms<br>
                         • <code>real_integrated_analyzer.py</code> - Orchestrates detection<br>
-                        • <code>dataset_specific_analyzer.py</code> - Handles known test datasets
+                        • <code>dataset_specific_analyzer.py</code> - Fixed example results for four known projects
                     </div>
                 </div>
             </div>
@@ -605,14 +605,14 @@
             <!-- Frontend & Backend Section -->
             <div id="app" class="section">
                 <h2 style="color: #667eea; margin-bottom: 10px;">Frontend &amp; Backend</h2>
-                <p style="color:#555;">The prototype has a web dashboard (frontend) that talks to a FastAPI service (backend). The screenshots show it running locally on four real projects.</p>
+                <p style="color:#555;">The prototype has a web dashboard (frontend) that talks to a FastAPI service (backend). The screenshots show it running locally with fixed example results for four well-known projects, which were not themselves analysed.</p>
                 <div class="fb-grid">
                     <div class="fb-box">
                         <h3>🖥️ Frontend: dashboard</h3>
                         <ul>
                             <li>Plain <b>HTML, CSS and JavaScript</b> (<code>services/dashboard/src</code>)</li>
                             <li>Served by <b>Nginx</b> in its own container at <code>localhost:3000</code></li>
-                            <li>Shows the headline metrics, lets you pick one of the 4 test projects, and starts the analysis</li>
+                            <li>Shows the headline metrics, lets you pick one of the 4 example projects, and starts the demo</li>
                             <li>Lists each finding with its <b>severity</b>, <b>tool</b>, <b>file &amp; line</b> and a <b>suggested fix</b></li>
                         </ul>
                     </div>
@@ -631,7 +631,7 @@
                         </table>
                     </div>
                 </div>
-                <h3 style="color:#667eea;margin-top:10px;">Screenshots: the dashboard on each test project</h3>
+                <h3 style="color:#667eea;margin-top:10px;">Screenshots: the dashboard for each example project</h3>
                 <p style="color:#777;font-size:13px;">Click any image to open it full size.</p>
                 <div class="shots">
                     <div class="shot"><a href="img/gs-spring-boot-1.jpg" target="_blank"><img src="img/gs-spring-boot-1.jpg" alt="Dashboard with gs-spring-boot selected" loading="lazy"></a><p><b>gs-spring-boot:</b> dashboard with project selection and headline metrics</p></div>

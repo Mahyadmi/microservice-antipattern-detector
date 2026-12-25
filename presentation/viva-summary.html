@@ -73,7 +73,7 @@
   </div>
   <ul>
     <li><b>Docker simulation of AWS serverless:</b> each container plays the role of a Lambda function or AWS service (PostgreSQL ≈ RDS, MinIO ≈ S3, Redis ≈ ElastiCache), so there were no cloud costs during the research. It was approved by the course leader.</li>
-    <li><b>Real pattern detection</b> on the actual source code of each project, not pre-set answers.</li>
+    <li><b>Working pattern detector</b> that scans Java and configuration files. The per-project results in the dashboard are fixed examples, not analyses of those projects.</li>
     <li><b>Normalisation + conflict-resolution design:</b> all tool results are converted into one format, then duplicates are matched by location, pattern type, <a href="semantic-similarity.html">description similarity</a> and timing.</li>
   </ul>
 </div>
@@ -90,13 +90,13 @@
   </div>
   <p style="font-size:14px;color:#555;">Precision/recall come from a preliminary validation on 2 files with 6 known anti-patterns. The cost is projected from AWS pricing: about £42 a year for 20 analyses a week, compared with £500+ a year for dedicated infrastructure.</p>
   <table>
-    <tr><th>Project tested</th><th>Size</th><th>Patterns found</th><th>Time</th></tr>
+    <tr><th>Example project (illustrative)</th><th>Size</th><th>Example patterns</th><th>Demo time</th></tr>
     <tr><td><b>gs-spring-boot</b> (Java)</td><td>15 files</td><td>2</td><td>~5 s</td></tr>
     <tr><td><b>spring-petclinic-microservices</b> (Java)</td><td>42 files</td><td>4</td><td>~15 s</td></tr>
     <tr><td><b>sock-shop</b> (Java, Node.js, Go)</td><td>38 files</td><td>5</td><td>~20 s</td></tr>
     <tr><td><b>eShopOnContainers</b> (.NET)</td><td>67 files</td><td>6</td><td>~35 s</td></tr>
   </table>
-  <p style="font-size:14px;color:#555;">Analysis time grew roughly in line with project size, not exponentially.</p>
+  <p style="font-size:14px;color:#555;">These figures are fixed examples used to demonstrate the dashboard. The projects were not analysed, and the times include set delays, so they are not performance measurements.</p>
 </div>
 
 <div class="achievements">
@@ -104,7 +104,7 @@
   <ul style="margin:0;">
     <li><span class="tag">NEW</span> cloud-native architecture that orchestrates several static-analysis tools in one pipeline</li>
     <li><span class="tag">PROOF OF CONCEPT</span> Docker-based simulation of AWS serverless for analysis workloads</li>
-    <li><span class="tag">RELIABLE</span> conservative detection with zero false positives in validation</li>
+    <li><span class="tag">PILOT</span> 4 of 6 known patterns found with no false positives, on two sample files only</li>
     <li><span class="tag">OPEN SOURCE</span> <a href="https://github.com/Mahyadmi/microservice-antipattern-detector">full code on GitHub</a></li>
   </ul>
   <p style="margin:12px 0 0;font-size:14px;"><b>Honest limits:</b> simplified tool concepts rather than full SonarQube/Roslyn/ArchUnit API integration; small validation set; Docker doesn't reproduce Lambda cold starts or scaling limits.</p>
@@ -112,7 +112,7 @@
 
 <div class="story">
   <b>The story:</b>
-  <span>Found 3 research gaps</span> → <span>Designed the architecture</span> → <span>Built a working prototype</span> → <span>Tested on 4 real projects</span> → <span>Shared it as open source</span>
+  <span>Found 3 research gaps</span> → <span>Designed the architecture</span> → <span>Built a working prototype</span> → <span>Checked the detector in a 2-file pilot</span> → <span>Shared it as open source</span>
 </div>
 
 <p class="foot">Mahyad Mirzabagheri · MSc Software Engineering · Supervisor: Dr Meriem Zouzou</p>
